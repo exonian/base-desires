@@ -1,7 +1,8 @@
+Blessed Tetaxi, Prophet of Tepok                                       || 90mm
 Lord Kroak                                                             || 80mm
 Ripperdactyl Chief                                                     || 50mm
 Saurus Astrolith Bearer                                                || 40mm
-Saurus Oldblood                                                        || 32mm
+Saurus Scar-Veteran                                                    || 32mm
 Saurus Oldblood on Carnosaur                                           || 120 x 92mm
 Saurus Scar-Veteran on Aggradon                                        || 90 x 52mm
 Saurus Scar-Veteran on Carnosaur                                       || 120 x 92mm
@@ -16,8 +17,7 @@ Aggradon Lancers                                                       || 75 x 4
 Bastiladon with Ark of Sotek                                           || 120 x 92mm
 Bastiladon with Solar Engine                                           || 120 x 92mm
 Engine of the Gods                                                     || 120 x 92mm
-Hunters of Huanchi with Dartpipes                                      || 28.5mm [1], 25mm [4]
-Hunters of Huanchi with Starstone Bolas                                || 28.5mm [2], 25mm [3]
+Hunters of Huanchi                                                     || 28.5mm [1], 25mm [4] or 28.5mm[2], 25mm [3]
 Kroxigor                                                               || 50mm
 Kroxigor Warspawned                                                    || 50mm
 Raptadon Chargers                                                      || 60 x 35mm

@@ -62,4 +62,4 @@ Scourgerunner Chariot                                                  || 120 x 
 Steam Tank                                                             || 120 x 92mm
 Toll's Companions                                                      || 40mm [1], 28.5mm [3]
 War Hydra                                                              || 120 x 92mm
-Wildercorps Hunters                                                    || 40mm [2], 28.5mm [3], 25mm [6]
+Wildercorps Hunters                                                    || 40mm [2], 32mm [3], 28.5mm [6]

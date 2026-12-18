@@ -68,12 +68,12 @@ function clean_text(text: string) :string {
     text = text.replaceAll("�", ".")  // for display and search
     text = text.replace(/(\w)/g, "$1th")  // weird th. In word, so lowercase
     text = text.replaceAll("", "Th")  // weird Th otherwise
-    text = text.replaceAll("", "fi")  // weird character
     text = text.replaceAll("", "ff")  // weird character
-    text = text.replaceAll("", "ffl")  // weird character
+    text = text.replaceAll("", "ft")  // weird character
     text = text.replaceAll("", "fl")  // weird character
-    text = text.replaceAll("", "ft")  // weird character
-    text = text.replaceAll("", "-")  // weird character
+    text = text.replaceAll("", "fl")  // weird character
+    text = text.replaceAll("", "fi")  // weird character sometimes a "fi" sometimes nothing??
+    text = text.replaceAll("", "ffl")  // weird character
     text = text.replaceAll("✹", "")  // star character indicating change
     text = text.replaceAll(String.fromCharCode(7), "")  // invisible control character
 
@@ -87,6 +87,8 @@ function make_faction_name(text: string) :string {
     text = text.replaceAll('-', '')
     text = text.replaceAll(' ', '')
     text = text.replaceAll('of', ' of ')
+    text = text.replaceAll('realmfilords', 'realmlords')  // the character that does this "fi" is so unpredictable there doesn't seem a neater way to remove it from these cases
+    text = text.replaceAll('fleshfieater', 'flesheater')  // the character that does this "fi" is so unpredictable there doesn't seem a neater way to remove it from these cases
     text = faction_name_first_words.reduce((text, word) => {
         return text.replace(word, word + ' ')
     }, text)
@@ -282,7 +284,7 @@ const warscroll_name_typos: Record<string, string> = {
     'A rch-Wa rlock': 'Arch-Warlock',
     'Darkoath Chieftain on Wa rsteed': 'Darkoath Chieftain on Warsteed',
     'Daemonsmith on Infernal Tau r u s': 'Daemonsmith on Infernal Taurus',
-    'Frazzlegit Shaman on Wa r-W heela': 'Frazzlegit Shaman on War-Wheela',
+    'Frazzlegit Shaman on Wa r-Wheela': 'Frazzlegit Shaman on War-Wheela',
     "Hed k ra k k a's Mad mob": "Hedkrakka's Madmob",
     'Hobg rot Va nd a l z': 'Hobgrot Vandalz',
     "K a i na n's Reapers": "Kainan's Reapers",
